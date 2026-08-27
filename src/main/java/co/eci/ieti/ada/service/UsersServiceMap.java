@@ -4,7 +4,7 @@ import co.eci.ieti.ada.model.User;
 import org.springframework.stereotype.Service;
 import java.util.*;
 
-@Service
+//@Service
 public class UsersServiceMap implements UsersService {
     private final Map<String, User> users = new HashMap<>();
 

@@ -2,10 +2,12 @@ package co.eci.ieti.ada.service;
 
 import co.eci.ieti.ada.model.User;
 import co.eci.ieti.ada.repository.UserRepository;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 import java.util.Optional;
 
+@Service
 public class UsersServiceImpl implements UsersService {
     private final UserRepository repository;
 
