@@ -2,6 +2,7 @@ package co.eci.ieti.ada.controller.health;
 
 import co.eci.ieti.ada.dto.AuthRequest;
 import co.eci.ieti.ada.dto.AuthResponse;
+import co.eci.ieti.ada.security.JwtUtil;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
